@@ -2,16 +2,16 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>一粟燃星</title>
-    <link>https://yfnwu.com/</link>
-    <description>人间小行云</description>
+    <link>https://www.yfnwu.com/</link>
+    <description>一粟燃星，人间小行云。个人独立博客，记录技术思考、阅读笔记、生活随笔与数字花园里的日常碎片。</description>
     <language>zh-cn</language>
     <generator>Gridea Pro</generator>
     <lastBuildDate>Sun, 09 Aug 2026 14:18:19 +0800</lastBuildDate>
-    <atom:link href="https://yfnwu.com/feed.xml" rel="self" type="application/rss+xml"></atom:link>
+    <atom:link href="https://www.yfnwu.com/feed.xml" rel="self" type="application/rss+xml"></atom:link>
     <item>
       <title>此去《长安三万里》</title>
-      <link>https://yfnwu.com/post/caswl/</link>
-      <guid isPermaLink="true">https://yfnwu.com/post/caswl/</guid>
+      <link>https://www.yfnwu.com/post/caswl/</link>
+      <guid isPermaLink="true">https://www.yfnwu.com/post/caswl/</guid>
       <pubDate>Thu, 10 Aug 2023 00:24:22 +0800</pubDate>
       <description><![CDATA[<p>我较少会为动画而去影院贡献经济，不过大唐诗文tag一出则另当别论。历史过去，诗词留下，我以为是其中少数可以称之为美和有趣的事物，读得愈多，自然想了解得愈多。</p>
 <!-- more -->
@@ -50,12 +50,12 @@
 ]]></description>
       <category>电影</category>
       <category>随笔</category>
-      <enclosure url="https://pic3.zhimg.com/v2-04b3190c1412032757b661b339e3fec2_r.jpg" length="0" type="image/jpeg"></enclosure>
+      <enclosure url="https://www.yfnwu.com/post-images/covers/caswl.jpg" length="0" type="image/jpeg"></enclosure>
     </item>
     <item>
       <title>PES2021 停服如何联机（PESBUL）</title>
-      <link>https://yfnwu.com/post/pes2021/</link>
-      <guid isPermaLink="true">https://yfnwu.com/post/pes2021/</guid>
+      <link>https://www.yfnwu.com/post/pes2021/</link>
+      <guid isPermaLink="true">https://www.yfnwu.com/post/pes2021/</guid>
       <pubDate>Tue, 03 Nov 2026 06:36:24 +0800</pubDate>
       <description><![CDATA[<ul>
 <li>
@@ -109,13 +109,10 @@
 <p>起初没有意识到游戏已停售，先花时间注册了外区 Steam 账户，进入商品页后才发现游戏已下架，无法购买。于是转为利用已有 Steam 库中的 eFootball PES 2021（depot 版本 1.7.2.1，DLC 1–7 完整），并应用 LITE bypass：</p>
 <ul>
 <li>
-<p><code>PES2021.exe</code> 替换为 1.7.2.0（453,546,496 字节）；</p>
+<p><code>PES2021.exe</code> 替换为 1.7.2.0；</p>
 </li>
 <li>
-<p><code>steam_api64.dll</code> 替换为 CreamAPI 版（835,584 字节）；</p>
-</li>
-<li>
-<p>原版备份为 <code>steam_api64_o.dll</code>（262,944 字节）。</p>
+<p><code>steam_api64.dll</code> 替换为 CreamAPI 版。</p>
 </li>
 </ul>
 <h3 id="5--pesbul-connector">5. 配置 PESBUL Connector</h3>
@@ -136,7 +133,7 @@
 151.247.209.104 ntleu.service.konami.net
 </code></pre>
 <h3 id="6-">6. 验证成功</h3>
-<p>Steam 启动 → Kick Off → 列表滚至底部 → Friendly Match Lobby → 创建房间（例：[6492]）。双方同版本、同数据、同 bypass，加入房间后开始比赛，联机成功。</p>
+<p>Steam 启动 → Kick Off → 列表滚至底部 → Friendly Match Lobby → 创建房间（对战室）。双方同版本、同数据、同 bypass，加入房间后开始比赛，联机成功。</p>
 <h3 id="7-">7. 账号问题（主要耗时点，非技术）</h3>
 <ul>
 <li>
@@ -228,17 +225,17 @@
       <category>游戏</category>
       <category>教程</category>
       <category>AI</category>
-      <enclosure url="https://img.3dmgame.com/uploads/images/thumbpicfirst/20200717/1594967494_906727.jpg" length="0" type="image/jpeg"></enclosure>
+      <enclosure url="https://www.yfnwu.com/post-images/covers/pes2021.jpg" length="0" type="image/jpeg"></enclosure>
     </item>
     <item>
       <title>评论系统迁移：从 Valine 到 Waline</title>
-      <link>https://yfnwu.com/post/walinecomment/</link>
-      <guid isPermaLink="true">https://yfnwu.com/post/walinecomment/</guid>
+      <link>https://www.yfnwu.com/post/walinecomment/</link>
+      <guid isPermaLink="true">https://www.yfnwu.com/post/walinecomment/</guid>
       <pubDate>Sun, 26 Jul 2026 06:03:44 +0800</pubDate>
       <description><![CDATA[<p>翻了下之前的折腾记录：</p>
 <ul>
-<li>2022 年写《<a href="https://yfnwu.com/post/Valine/">Valine评论异常解决</a>》，LeanCloud 国际版 <code>us-api.leancloud.cn</code> 下线，靠自定义 <code>serverURLs</code> 续命；</li>
-<li>2023 年写《<a href="https://yfnwu.com/post/ValineGT/">Valine折腾再记</a>》，LeanCloud 国际版共享域名 <code>*.avosapps.us</code> 对国内 IP 返回 1020 直接被墙，评论提交必失败，FQ 才能用。</li>
+<li>2022 年写《<a href="https://www.yfnwu.com/post/Valine/">Valine评论异常解决</a>》，LeanCloud 国际版 <code>us-api.leancloud.cn</code> 下线，靠自定义 <code>serverURLs</code> 续命；</li>
+<li>2023 年写《<a href="https://www.yfnwu.com/post/ValineGT/">Valine折腾再记</a>》，LeanCloud 国际版共享域名 <code>*.avosapps.us</code> 对国内 IP 返回 1020 直接被墙，评论提交必失败，FQ 才能用。</li>
 </ul>
 <!-- more -->
 <p>但是，LeanCloud 将于 2027 年 1 月 12 日停止对外提供服务，这下又得折腾了。不过，现在有AI辅助，时代进步的具象化，工具真的听得懂人话了，哈哈。</p>
@@ -345,8 +342,8 @@
     </item>
     <item>
       <title>黄焖鸡启示录</title>
-      <link>https://yfnwu.com/post/hmjqsl/</link>
-      <guid isPermaLink="true">https://yfnwu.com/post/hmjqsl/</guid>
+      <link>https://www.yfnwu.com/post/hmjqsl/</link>
+      <guid isPermaLink="true">https://www.yfnwu.com/post/hmjqsl/</guid>
       <pubDate>Sun, 02 Mar 2025 16:16:58 +0800</pubDate>
       <description><![CDATA[<p>我照旧选择了周五晚十一点K1437，七个小时睡到余姚。同样是上铺，这次车顶铁皮不大听话，嘎吱嘎吱吵醒了我的凌晨。</p>
 <!-- more -->
@@ -390,8 +387,8 @@
     </item>
     <item>
       <title>养鸭往事（四）</title>
-      <link>https://yfnwu.com/post/yyws4/</link>
-      <guid isPermaLink="true">https://yfnwu.com/post/yyws4/</guid>
+      <link>https://www.yfnwu.com/post/yyws4/</link>
+      <guid isPermaLink="true">https://www.yfnwu.com/post/yyws4/</guid>
       <pubDate>Sun, 24 Nov 2024 17:16:33 +0800</pubDate>
       <description><![CDATA[<p>前些日子，我又回到了那个水库。</p>
 <!-- more -->
@@ -474,8 +471,8 @@
     </item>
     <item>
       <title>养鸭往事（三）</title>
-      <link>https://yfnwu.com/post/yyws3/</link>
-      <guid isPermaLink="true">https://yfnwu.com/post/yyws3/</guid>
+      <link>https://www.yfnwu.com/post/yyws3/</link>
+      <guid isPermaLink="true">https://www.yfnwu.com/post/yyws3/</guid>
       <pubDate>Sun, 24 Nov 2024 17:06:52 +0800</pubDate>
       <description><![CDATA[<p>我养鸭时，试过六天不吃东西不睡觉，只喝红牛的，一天喝二十瓶左右。喝到最后，就似喝药一样是苦涩的，小便也是红牛一样。<br />
 那是十年前的事情了，当时进了三万鸭苗，冬天，下小雨，冷，没工人。如果睡半个小时，鸭苗扎堆就死超过一千只。<br />
@@ -562,8 +559,8 @@
     </item>
     <item>
       <title>养鸭往事（二）</title>
-      <link>https://yfnwu.com/post/yyws2/</link>
-      <guid isPermaLink="true">https://yfnwu.com/post/yyws2/</guid>
+      <link>https://www.yfnwu.com/post/yyws2/</link>
+      <guid isPermaLink="true">https://www.yfnwu.com/post/yyws2/</guid>
       <pubDate>Sun, 24 Nov 2024 16:53:34 +0800</pubDate>
       <description><![CDATA[<p>虚伪是人类生存的需要。但其实虚伪是很辛苦很难受的，如果不是为了生存，人们本能的更愿意真实的。可惜真实通常会增加生存的难度，善良通常也会增加生存的难度。真实是很奢侈的行为，善良也是。<br />
 人们在同类面前表现真实和善良成本很高，这需要很强的实力。</p>
@@ -645,8 +642,8 @@
     </item>
     <item>
       <title>养鸭往事（一）</title>
-      <link>https://yfnwu.com/post/yyws1/</link>
-      <guid isPermaLink="true">https://yfnwu.com/post/yyws1/</guid>
+      <link>https://www.yfnwu.com/post/yyws1/</link>
+      <guid isPermaLink="true">https://www.yfnwu.com/post/yyws1/</guid>
       <pubDate>Sun, 24 Nov 2024 16:07:17 +0800</pubDate>
       <description><![CDATA[<p>我从事养殖业近20年。多数时候每个水库都是养三年五年后就换一个，野生动物兴旺时我就要换水库。<br />
 比如开始时只有十几只野猪来偷饲料，但三年后就会有几十只，奔跑起来轰轰地响。<br />
@@ -761,8 +758,8 @@
     </item>
     <item>
       <title>直到我的膝盖中了一箭</title>
-      <link>https://yfnwu.com/post/cwmxz/</link>
-      <guid isPermaLink="true">https://yfnwu.com/post/cwmxz/</guid>
+      <link>https://www.yfnwu.com/post/cwmxz/</link>
+      <guid isPermaLink="true">https://www.yfnwu.com/post/cwmxz/</guid>
       <pubDate>Tue, 25 Jun 2024 17:22:51 +0800</pubDate>
       <description><![CDATA[<p>今夕何夕<br />
 小雨淅淅<br />
@@ -783,22 +780,22 @@
 <hr />
 <p>窗外雨还在下。</p>
 <hr />
-<p>&ldquo;人活在世上，如同囚犯一般，在这世界上，所有的人都是相互禁锢着的。&rdquo;<br />
-&ldquo;爱情是生命中最美好的事情，但它也是世界上最痛苦的事情之一。&rdquo;<br />
-&ldquo;我们总是以为自己可以掌控自己的命运，然而，我们的命运是由我们的行为和选择所决定的。&rdquo;<br />
-&ldquo;人们总是被迷惑着，追求那些看似有价值的事物，但这些事物通常都是虚无缥缈的。&rdquo;<br />
-&ldquo;我们每个人都生活在自己的世界里，无法理解别人的痛苦和快乐。&rdquo;<br />
-&ldquo;我们每个人都有一个内心，但我们通常不敢面对自己的内心，因为它会揭示我们最深层的欲望和恐惧。&rdquo;<br />
-&ldquo;人们总是在寻找幸福，但幸福并不是一个可以被追求的东西，它只有在我们不去追求的时候才会自然而然地到来。&rdquo;<br />
-&ldquo;我们每个人都有能力做出正确的决定，但我们通常会被外界因素所左右。&rdquo;</p>
+<p>“人活在世上，如同囚犯一般，在这世界上，所有的人都是相互禁锢着的。”<br />
+“爱情是生命中最美好的事情，但它也是世界上最痛苦的事情之一。”<br />
+“我们总是以为自己可以掌控自己的命运，然而，我们的命运是由我们的行为和选择所决定的。”<br />
+“人们总是被迷惑着，追求那些看似有价值的事物，但这些事物通常都是虚无缥缈的。”<br />
+“我们每个人都生活在自己的世界里，无法理解别人的痛苦和快乐。”<br />
+“我们每个人都有一个内心，但我们通常不敢面对自己的内心，因为它会揭示我们最深层的欲望和恐惧。”<br />
+“人们总是在寻找幸福，但幸福并不是一个可以被追求的东西，它只有在我们不去追求的时候才会自然而然地到来。”<br />
+“我们每个人都有能力做出正确的决定，但我们通常会被外界因素所左右。”</p>
 <p>——《人性的枷锁》</p>
 ]]></description>
       <category>日记</category>
     </item>
     <item>
       <title>前路漫漫亦慢慢</title>
-      <link>https://yfnwu.com/post/qlmmymm/</link>
-      <guid isPermaLink="true">https://yfnwu.com/post/qlmmymm/</guid>
+      <link>https://www.yfnwu.com/post/qlmmymm/</link>
+      <guid isPermaLink="true">https://www.yfnwu.com/post/qlmmymm/</guid>
       <pubDate>Mon, 22 Jan 2024 21:03:33 +0800</pubDate>
       <description><![CDATA[<p>阴天 周一</p>
 <!-- more -->

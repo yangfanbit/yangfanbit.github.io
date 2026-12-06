@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://yfnwu.com/sitemap.xml
+Sitemap: https://www.yfnwu.com/sitemap.xml
